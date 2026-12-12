@@ -54,3 +54,4 @@ Reopen the `src/main.rs` file. You’ll be writing all the code in this file.
 
 ## 2. Processing a Guess
 
+The first part of the guessing game program will ask for user input, process that input, and check that the input is in the expected form. To start, we’ll allow the player to input a guess. Enter the code in Listing 2-1 into `src/main.rs.`
